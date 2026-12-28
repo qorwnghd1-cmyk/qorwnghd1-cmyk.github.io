@@ -1,1 +1,1 @@
-# qorwnghd1-cmyk.github.i
+# qorwnghd1-cmyk.github.io
